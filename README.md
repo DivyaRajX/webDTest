@@ -8,10 +8,16 @@ First i see the problem then i figured out the api and see the api data in the c
 
 
 **Steps**
+
+
 1.create a vite application - > npm install vite@latest
+
 2.added the componets folder that has the navbar, product and search bar.
+
 3.added the pages section that has only home page.
+
 4.added the api key in the services section.
+
 5.added extra dim feature in the images.
 
 
