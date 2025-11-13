@@ -1,1 +1,18 @@
-@import "tailwindcss";
+ @import "tailwindcss"; 
+
+
+ .product-image-wrap {
+  position: relative;
+}
+.product-image-fade {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 60%;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(245,245,245,1) 100%);
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}
